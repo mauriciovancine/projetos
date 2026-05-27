@@ -1,0 +1,460 @@
+%==============================================================================
+% Projeto de Pesquisa - Concurso de pesquisador na Unicamp - NEPAM
+%==============================================================================
+
+\documentclass[12pt,a4paper,oneside]{article}
+
+%==============================================================================
+% Pacotes essenciais
+%==============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+% Fonte Times New Roman-like
+\usepackage{newtxtext,newtxmath}
+
+\usepackage{setspace}
+\setstretch{1.0}
+
+\usepackage{indentfirst}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+%==============================================================================
+% Tabelas
+%==============================================================================
+\usepackage{booktabs}
+\usepackage[table]{xcolor} 
+
+%==============================================================================
+% Referencias
+%==============================================================================
+\usepackage{natbib}
+
+%==============================================================================
+% Hiperlinks
+%==============================================================================
+\usepackage[
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+]{hyperref}
+
+%==============================================================================
+% Configuracao da pagina
+%==============================================================================
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    left=2.5cm,
+    right=2.5cm,
+    top=3cm,
+    bottom=2cm
+}
+
+\usepackage{fancyhdr}
+\usepackage{parskip}
+
+%==============================================================================
+% Formatacao dos titulos
+%==============================================================================
+\usepackage{titlesec}
+
+% Seções e subseções em tamanho normal (12pt)
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{1em}{}
+
+%==============================================================================
+% Nomes em portugues
+%==============================================================================
+\renewcommand{\contentsname}{Sumário}
+\renewcommand{\refname}{Referências}
+
+%==============================================================================
+% Cabecalho e rodape
+%==============================================================================
+\pagestyle{fancy}
+\lhead{\footnotesize Projeto de Pesquisa}
+\rhead{\footnotesize \emph{Maurício Humberto Vancine}}
+\cfoot{}
+\rfoot{\bfseries\thepage}
+
+%==============================================================================
+% INÍCIO DO DOCUMENTO
+%==============================================================================
+\begin{document}
+
+%==============================================================================
+% CAPA
+%==============================================================================
+\begin{center}
+\thispagestyle{empty}
+
+PROJETO DE PESQUISA \\[0.3cm]
+PESQUISADOR EM MODELAGEM ECOLÓGICA \\[0.3cm]
+UNIVERSIDADE ESTADUAL DE CAMPINAS (UNICAMP) 
+
+\vfill
+
+\textbf{Integração de dados de agrotóxicos, uso e cobertura da terra e saúde pública no Brasil: uma abordagem multiescalar baseada em hidrologia, sensoriamento remoto e biomonitoramento}
+
+\vfill
+
+\begin{minipage}{0.85\textwidth}
+\noindent Projeto de Pesquisa apresentado à Universidade Estadual de Campinas (Unicamp).
+\end{minipage}
+
+\vspace{1cm}
+
+\textbf{Candidato}: Maurício Humberto Vancine
+
+Campinas/SP -- 2026
+
+\end{center}
+
+%==============================================================================
+% RESUMO
+%==============================================================================
+\newpage
+\fancyfoot[R]{}
+\section*{Resumo}
+Este projeto propõe integrar dados ambientais e de saúde para avaliar os impactos de agrotóxicos no Brasil. A abordagem combina informações de uso e cobertura da terra, como as geradas pelo MapBiomas, com dados de qualidade da água e registros de saúde pública do Sistema Único de Saúde. O objetivo é identificar onde os agrotóxicos são aplicados, como se dispersam no ambiente e quais populações estão mais expostas. A dispersão será modelada com base na hidrologia das bacias, considerando relevo, drenagem e uso do solo. Os dados observados de contaminação da água serão utilizados para validar os modelos espaciais. Regiões críticas serão selecionadas para coleta de campo, incluindo amostras de água, solo e ar. Nessas áreas, também serão realizados exames de sangue em populações locais para detectar exposição a pesticidas. Os resultados ambientais e biológicos serão integrados a dados epidemiológicos, com foco em doenças como câncer. A análise permitirá identificar padrões espaciais de risco e possíveis associações entre exposição e saúde. O projeto busca preencher lacunas na integração entre ambiente e saúde pública. Espera-se gerar mapas de risco, identificar áreas prioritárias e apoiar políticas públicas. A abordagem é inovadora por combinar sensoriamento remoto, modelagem hidrológica e biomonitoramento humano. Também tem potencial para aplicação em gestão ambiental e vigilância sanitária.
+
+\vspace{0.5cm}
+\noindent \textbf{Palavras-chave:} conectividade funcional, movimento, corredores ecológicos, mudanças climáticas, restauração, priorização espacial.
+
+%==============================================================================
+% SUMARIO
+%==============================================================================
+\newpage
+\tableofcontents
+
+%==============================================================================
+% INTRODUÇÃO
+%==============================================================================
+\newpage
+\fancyfoot[R]{\bfseries\thepage}
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section{Introdução}
+Este projeto propõe integrar dados ambientais e de saúde para avaliar os impactos de agrotóxicos no Brasil. A abordagem combina informações de uso e cobertura da terra, como as geradas pelo MapBiomas, com dados de qualidade da água e registros de saúde pública do Sistema Único de Saúde \citep{huais2025}. 
+
+%==============================================================================
+% OBJETIVOS
+%==============================================================================
+\section{Objetivos}
+
+\subsection{Objetivo geral}
+Integrar dados de uso da terra, hidrologia, contaminação ambiental e saúde pública para avaliar a exposição a agrotóxicos no Brasil e seus potenciais efeitos sobre a saúde humana.
+
+\subsection{Objetivos específicos}
+
+\begin{itemize}
+\item Modelar rotas de transporte (superficial e subsuperficial) em bacias hidrográficas
+\item Integrar dados de monitoramento de água (e.g., SISAGUA)
+\item Identificar hotspots de contaminação potencial
+\item Validar padrões espaciais com coleta de campo (água, solo e ar)
+\item Avaliar exposição humana via biomonitoramento (exames de sangue)
+\item Relacionar exposição com dados epidemiológicos (ênfase em câncer)
+\end{itemize}
+
+%==============================================================================
+% HIPOTESES
+%==============================================================================
+\section{Hipóteses}
+
+\begin{itemize}
+\item H1: Áreas com maior proporção de agricultura intensiva apresentam maior risco de contaminação hídrica
+\item H2: A conectividade hidrológica amplifica a dispersão de agrotóxicos em escala de bacia
+\item H3: Regiões a jusante acumulam contaminantes independentemente da produção local
+\item H4: Existe associação espacial entre exposição crônica a agrotóxicos e incidência de câncer
+\end{itemize}
+
+%==============================================================================
+% METODOS
+%==============================================================================
+\section{Métodos}
+
+\subsection{Área de Estudo}
+\begin{itemize}
+\item Escala nacional (Brasil)
+\item Análises hierárquicas:
+\item Biomas
+\item Bacias hidrográficas
+\item Sub-bacias críticas (zoom operacional)
+\item Inclui análise transfronteiriça (e.g., Bacia do Paraguai – influência externa).
+\end{itemize}
+
+\subsection{Bases de Dados}
+\textit{Ambientais}
+\begin{itemize}
+\item Uso e cobertura da terra (MapBiomas)
+\item Hidrografia (ANA, HydroSHEDS)
+\item Topografia (SRTM)
+\item Solos (EMBRAPA)
+\item Clima (CHIRPS, ERA5)
+\item Agrotóxicos
+\item Monitoramento da água (SISAGUA)
+\item Dados abertos do Ministério da Saúde
+\item Relatórios independentes (e.g., Mapa da Água)
+\end{itemize}
+
+\textit{Saúde}
+\begin{itemize}
+\item Registros do SUS (DATASUS)
+\item Incidência de câncer (INCA)
+\item Dados hospitalares georreferenciados
+\end{itemize}
+
+\subsection{Mapeamento de fontes}
+\begin{itemize}
+\item Classificação de áreas agrícolas por tipo de cultura
+\item Proxy de uso de agrotóxicos por cultura
+\item Modelos espaciais (GLM, Random Forest)
+\end{itemize}
+
+\subsection{Modelagem hidrológica}
+\textit{Delineamento de bacias e fluxo}
+\begin{itemize}
+\item Direção de fluxo (D8)
+\item Acumulação de fluxo
+\end{itemize}
+
+\textit{Modelagem de transporte}
+\begin{itemize}
+\item Runoff superficial
+\item Conectividade hidrológica
+\end{itemize}
+
+\textit{Integração}
+\begin{itemize}
+\item Uso da terra + relevo + drenagem
+\item Output: mapas de risco de exportação de contaminantes
+\end{itemize}
+
+\subsection{Integração com dados observados}
+\begin{itemize}
+\item Cruzamento com dados do SISAGUA
+\item GAMs espaciais
+\item Modelos hierárquicos bayesianos
+\item Krigagem / INLA
+\end{itemize}
+
+\subsection{Coleta de campo (validação)}
+\begin{itemize}
+\item Desenho amostral
+\item Seleção de hotspots e gradientes
+\item Interseções de rios
+\item Montante vs jusante
+\item Áreas agrícolas vs controle
+\item Tipos de amostras
+\item Água (superficial e subterrânea)
+\item Solo
+\item Ar (aerossóis / deriva)
+\item Análises
+\item Cromatografia (GC-MS, LC-MS)
+\item Identificação de compostos ativos
+\end{itemize}
+
+\subsection{Biomonitoramento humano}
+\begin{itemize}
+\item Amostragem em populações expostas
+\item Exames de sangue
+\item Resíduos de pesticidas
+\item Biomarcadores (colinesterase, por exemplo)
+\item Aspectos éticos
+\item Aprovação em comitê de ética
+\item Consentimento informado
+\end{itemize}
+
+\subsection{Integração com saúde pública}
+\textit{Dados do SUS}
+\begin{itemize}
+\item Incidência de câncer
+\item Internações
+\end{itemize}
+
+\textit{Modelagem}
+\begin{itemize}
+\item Modelos espaço-temporais
+\item Regressão ecológica
+\item Ajuste para confundidores (renda, idade, urbanização)
+\end{itemize}
+
+%==============================================================================
+% CRONOGRAMA
+%==============================================================================
+\section{Cronograma}
+
+O cronograma está estruturado em três anos, com execução parcialmente sobreposta dos objetivos, integrando modelagem espacial, validação empírica e análise epidemiológica.
+
+\renewcommand{\arraystretch}{1.5}
+\begin{center}
+\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.2cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}}
+\toprule
+\textbf{Atividades} 
+& \multicolumn{2}{c|}{\textbf{Ano 1}} 
+& \multicolumn{2}{c|}{\textbf{Ano 2}} 
+& \multicolumn{2}{c}{\textbf{Ano 3}} \\
+
+\cmidrule(r){2-3} \cmidrule(r){4-5} \cmidrule(r){6-7}
+& \textbf{1º Sem.} & \textbf{2º Sem.} 
+& \textbf{1º Sem.} & \textbf{2º Sem.} 
+& \textbf{1º Sem.} & \textbf{2º Sem.} \\
+\midrule
+
+% Atividades gerais
+\multicolumn{7}{l}{\textbf{Atividades gerais}} \\
+Proposta para financiamento
+& \cellcolor{gray!50} & & & & & \\
+Formação de alunos
+& \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+Orientação de alunos
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Divulgação científica
+& & \cellcolor{gray!50} & & \cellcolor{gray!50} & & \cellcolor{gray!50}\\
+
+% Objetivo 1
+\multicolumn{7}{l}{\textbf{Objetivo 1: mapeamento de uso da terra e fontes de agrotóxicos}} \\
+Compilação e processamento de dados (uso da terra, solos, clima)
+& \cellcolor{gray!50} & \cellcolor{gray!50} & & & & \\
+Modelagem espacial de fontes (proxy de uso de agrotóxicos)
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+Redação dos manuscritos               
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+\hline
+
+% Objetivo 2
+\multicolumn{7}{l}{\textbf{Objetivo 2: modelagem hidrológica e transporte de contaminantes}} \\
+Delineamento de bacias e modelagem hidrológica
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+Modelagem de conectividade e fluxo de contaminantes
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+Redação dos manuscritos               
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+\hline
+
+% Objetivo 3
+\multicolumn{7}{l}{\textbf{Objetivo 3: integração com dados observados e validação}} \\
+Compilação de dados de qualidade da água (SISAGUA e outros)
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+Análises estatísticas e geoestatísticas
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+Planejamento e execução de coleta de campo (água, solo, ar)
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Redação dos manuscritos               
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+\hline
+
+% Objetivo 4
+\multicolumn{7}{l}{\textbf{Objetivo 4: biomonitoramento e exposição humana}} \\
+Desenho amostral e aprovação ética
+& & & \cellcolor{gray!50} & & & \\
+Coleta de dados (exames de sangue)
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Análise de biomarcadores
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Redação dos manuscritos               
+& & & & & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+\hline
+
+% Objetivo 5
+\multicolumn{7}{l}{\textbf{Objetivo 5: integração com dados de saúde e análise epidemiológica}} \\
+Compilação de dados epidemiológicos (SUS, câncer)
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Modelagem espaço-temporal (exposição vs saúde)
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Redação dos manuscritos               
+& & & & & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+
+\bottomrule
+\end{tabular}
+\end{center}
+%==============================================================================
+% RESULTADOS ESPERADOS
+%==============================================================================
+\section{Resultados esperados}
+
+\subsection{Produção científica}
+\begin{itemize}
+\item Publicação de artigos científicos sobre modelagem espacial da contaminação por agrotóxicos, integrando dados de uso e cobertura da terra (e.g., :contentReference[oaicite:1]{index=1}), hidrologia e qualidade da água.
+\item Publicação de estudos sobre transporte de contaminantes em bacias hidrográficas, incorporando conectividade hidrológica, relevo e características do solo.
+\item Publicação de artigos sobre validação empírica de modelos ambientais com dados de campo (água, solo e ar), incluindo análises químicas de resíduos de agrotóxicos.
+\item Publicação de estudos sobre exposição humana a agrotóxicos utilizando biomarcadores em populações expostas.
+\item Publicação de análises epidemiológicas integrando exposição ambiental e incidência de doenças (e.g., câncer), utilizando modelos espaço-temporais.
+\item Estabelecimento de colaborações nacionais e internacionais nas áreas de ecologia espacial, saúde ambiental e epidemiologia.
+\end{itemize}
+
+\subsection{Impactos acadêmicos}
+\begin{itemize}
+\item Formação de recursos humanos qualificados em ecologia espacial, sensoriamento remoto, saúde ambiental e modelagem estatística.
+\item Integração interdisciplinar entre ecologia, hidrologia, toxicologia e epidemiologia.
+\item Consolidação de grupos de pesquisa como referência em estudos integrados de ambiente e saúde.
+\item Organização de cursos, workshops e treinamentos em análise espacial de risco ambiental e integração de dados ambientais e de saúde.
+\end{itemize}
+
+\subsection{Aplicações práticas}
+\begin{itemize}
+\item Desenvolvimento de mapas operacionais de risco para apoio à vigilância ambiental e sanitária.
+\item Apoio à tomada de decisão em políticas públicas relacionadas ao uso de agrotóxicos e monitoramento da qualidade ambiental.
+\item Identificação de áreas prioritárias para monitoramento e mitigação da contaminação.
+\item Subsídios para programas de saúde pública focados em populações expostas.
+\item Potencial desenvolvimento de plataformas digitais para visualização e integração de dados ambientais e epidemiológicos.
+\end{itemize}
+
+%==============================================================================
+% INFRAESTRUTURA NECESSÁRIA
+%==============================================================================
+\section{Infraestrutura}
+A execução do projeto requer uma sala equipada com pelo menos dois computadores com acesso à internet, destinados ao processamento e análise de dados tabulares, geoespaciais e biomédicos. Recomenda-se que as máquinas possuam unidades de armazenamento SSD de, no mínimo, 2~TB, 64~GB de memória RAM e processadores de desempenho equivalente ou superior ao Intel Core Ultra 5, garantindo eficiência na manipulação de grandes volumes de dados e na execução de modelos computacionalmente intensivos.
+
+No contexto biomédico, a infraestrutura deverá suportar o armazenamento, integração e análise de dados provenientes de fontes heterogêneas (e.g., registros epidemiológicos, dados clínicos agregados, bases públicas de saúde e dados ambientais associados), exigindo compatibilidade com softwares estatísticos (R, Python) e ferramentas de geoprocessamento (QGIS, GRASS GIS). Sempre que aplicável, os dados serão tratados de acordo com protocolos de segurança e confidencialidade, respeitando normas éticas e de proteção de dados.
+
+Para assegurar a integridade, segurança e reprodutibilidade dos dados, serão utilizados dois dispositivos de armazenamento externo (HDs de 4~TB cada) para backup local, além de um serviço de armazenamento em nuvem (e.g., Google Drive, OneDrive ou Dropbox) para backup remoto e versionamento dos arquivos. Essa estrutura permite redundância no armazenamento e minimiza riscos de perda de dados ao longo do projeto.
+
+%==============================================================================
+% PLANO ORÇAMENTÁRIO
+%==============================================================================
+\section{Plano orçamentário}
+O plano orçamentário prevê três bolsas, considerando o curto período do projeto: uma bolsa de apoio técnico à pesquisa, voltada à compilação e organização de dados; uma bolsa de iniciação científica; e uma bolsa de mestrado. Os valores das bolsas estão baseados na Tabela de Valores de Bolsas no País do CNPq\footnote{Tabela de Valores de Bolsas no País do CNPq em 29/03/2026: \url{https://www.gov.br/cnpq/pt-br/acesso-a-informacao/bolsas-e-auxilios/copy_of_modalidades/tabela-de-valores-no-pais}.}.
+
+\renewcommand{\arraystretch}{1.5}
+\begin{center}
+\begin{tabular}{l|*{6}{>{\centering\arraybackslash}p{1.2cm}}}
+\toprule
+\textbf{Atividades} 
+& \multicolumn{2}{c}{\textbf{Ano 1}} 
+& \multicolumn{2}{c}{\textbf{Ano 2}} 
+& \multicolumn{2}{c}{\textbf{Ano 3}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+& Sem1 & Sem2 & Sem1 & Sem2 & Sem1 & Sem2 \\
+\midrule
+Bolsa de apoio técnico à pesquisa & 0 & 4.620 & 4.620 & 4.620 & 4.620 & 0\\
+\midrule
+Bolsa de iniciação científica & 0 & 4.200 & 4.200 & 4.200 & 4.200 & 0\\
+\midrule
+Bolsa de mestrado & 0 & 12.600 & 12.600 & 12.600 & 12.600 & 0\\
+\hline
+Computadores & 20.000 & 0 & 0 & 0 & 0 & 0 \\
+\hline
+HDs externos & 2.000 & 0 & 0 & 0 & 0 & 0 \\
+\hline
+Material de consumo & 500 & 500 & 500 & 500 & 500 & 500 \\
+\midrule
+\textbf{Total (R\$)} & \multicolumn{6}{c}{\textbf{R\$ 110.680}} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%==============================================================================
+% REFERÊNCIAS
+%==============================================================================
+\bibliographystyle{agsm}
+\bibliography{refs}
+
+\end{document}
