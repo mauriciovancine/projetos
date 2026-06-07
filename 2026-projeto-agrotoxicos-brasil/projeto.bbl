@@ -1,300 +1,165 @@
-\begin{thebibliography}{xx}
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
 
-\harvarditem[Alves-Ferreira et~al.]{Alves-Ferreira, Vancine, Mota, Bello,
-  Sobral‐Souza, Percequillo, Lacher, Galetti \harvardand\
-  Bovendorp}{2025}{alvesferreira2025}
-Alves-Ferreira, G., Vancine, M.~H., Mota, F. M.~M., Bello, C., Sobral‐Souza,
-  T., Percequillo, A.~R., Lacher, T.~E., Galetti, M. \harvardand\ Bovendorp,
-  R.~S.  \harvardyearleft 2025\harvardyearright , `From {Hot} to {Cold}
-  {Spots}: {Climate} {Change} is {Projected} to {Modify} {Diversity} {Patterns}
-  of {Small} {Mammals} in a {Biodiversity} {Hotspot}', {\em Diversity and
-  Distributions} {\bf 31}(5),~e70026.
 
-\harvarditem[Amatulli et~al.]{Amatulli, Domisch, Tuanmu, Parmentier, Ranipeta,
-  Malczyk \harvardand\ Jetz}{2018}{amatulli2018}
-Amatulli, G., Domisch, S., Tuanmu, M.-N., Parmentier, B., Ranipeta, A.,
-  Malczyk, J. \harvardand\ Jetz, W.  \harvardyearleft 2018\harvardyearright ,
-  `A suite of global, cross-scale topographic variables for environmental and
-  biodiversity modeling', {\em Scientific Data} {\bf 5}(1),~180040.
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global}
+    \entry{huais2025}{article}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=e326706dd3b45f61a2e6c706f33407ca}{%
+           family={Huais},
+           familyi={H\bibinitperiod},
+           given={Pablo\bibnamedelima Yair},
+           giveni={P\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cc334885f0464d97da2444357d8a580}{%
+           family={Osorio‐Olvera},
+           familyi={O\bibinithyphendelim O\bibinitperiod},
+           given={Luis},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5934484872562079ced9a3a46275e03f}{%
+           family={Cordier},
+           familyi={C\bibinitperiod},
+           given={Javier\bibnamedelima Maximiliano},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f880a9ce7c58efb0fdbe2598a54407a9}{%
+           family={Tomba},
+           familyi={T\bibinitperiod},
+           given={Ana\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=429894b1a3f608f4303f608fbd16d3bf}{%
+           family={Soberón},
+           familyi={S\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8bc788dc87c7f3e5b1a191a2e536bc4}{%
+           family={Loyola},
+           familyi={L\bibinitperiod},
+           given={Rafael},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce63558f0d52f9023df7bced1ebce0d8}{%
+           family={Nori},
+           familyi={N\bibinitperiod},
+           given={Javier},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fd9d9de5a1086fad7beccefe533b6000}
+      \strng{fullhash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{bibnamehash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{authorbibnamehash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{authornamehash}{fd9d9de5a1086fad7beccefe533b6000}
+      \strng{authorfullhash}{f92fe52df8cf32bb68be41a3426346aa}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Global Ecology and Biogeography}
+      \field{number}{1}
+      \field{title}{Rethinking {Global} {Hotspots} for {Threatened} {Terrestrial} {Vertebrates}}
+      \field{volume}{34}
+      \field{year}{2025}
+      \field{pages}{e13942}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1111/geb.13942
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global}
+    \entry{huais2025}{article}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=e326706dd3b45f61a2e6c706f33407ca}{%
+           family={Huais},
+           familyi={H\bibinitperiod},
+           given={Pablo\bibnamedelima Yair},
+           giveni={P\bibinitperiod\bibinitdelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cc334885f0464d97da2444357d8a580}{%
+           family={Osorio‐Olvera},
+           familyi={O\bibinithyphendelim O\bibinitperiod},
+           given={Luis},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5934484872562079ced9a3a46275e03f}{%
+           family={Cordier},
+           familyi={C\bibinitperiod},
+           given={Javier\bibnamedelima Maximiliano},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f880a9ce7c58efb0fdbe2598a54407a9}{%
+           family={Tomba},
+           familyi={T\bibinitperiod},
+           given={Ana\bibnamedelima N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=429894b1a3f608f4303f608fbd16d3bf}{%
+           family={Soberón},
+           familyi={S\bibinitperiod},
+           given={Jorge},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f8bc788dc87c7f3e5b1a191a2e536bc4}{%
+           family={Loyola},
+           familyi={L\bibinitperiod},
+           given={Rafael},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce63558f0d52f9023df7bced1ebce0d8}{%
+           family={Nori},
+           familyi={N\bibinitperiod},
+           given={Javier},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{fd9d9de5a1086fad7beccefe533b6000}
+      \strng{fullhash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{bibnamehash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{authorbibnamehash}{f92fe52df8cf32bb68be41a3426346aa}
+      \strng{authornamehash}{fd9d9de5a1086fad7beccefe533b6000}
+      \strng{authorfullhash}{f92fe52df8cf32bb68be41a3426346aa}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Global Ecology and Biogeography}
+      \field{number}{1}
+      \field{title}{Rethinking {Global} {Hotspots} for {Threatened} {Terrestrial} {Vertebrates}}
+      \field{volume}{34}
+      \field{year}{2025}
+      \field{pages}{e13942}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1111/geb.13942
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
 
-\harvarditem[Anantharaman et~al.]{Anantharaman, Hall, Shah \harvardand\
-  Edelman}{2020}{anantharaman2020}
-Anantharaman, R., Hall, K., Shah, V.~B. \harvardand\ Edelman, A.
-  \harvardyearleft 2020\harvardyearright , `Circuitscape in {Julia}: {High}
-  {Performance} {Connectivity} {Modelling} to {Support} {Conservation}
-  {Decisions}', {\em Proceedings of the JuliaCon Conferences} {\bf 1}(1),~58.
-
-\harvarditem[Anunciação et~al.]{Anunciação, Ernst, Martello, Vancine,
-  Carvalho \harvardand\ Ribeiro}{2023}{anunciacao2023}
-Anunciação, P.~R., Ernst, R., Martello, F., Vancine, M.~H., Carvalho, L. M.
-  T.~D. \harvardand\ Ribeiro, M.~C.  \harvardyearleft 2023\harvardyearright ,
-  `Climate-driven loss of taxonomic and functional richness in brazilian
-  atlantic forest anurans', {\em Perspectives in Ecology and Conservation} {\bf
-  21}(4),~274--285.
-
-\harvarditem[Bello et~al.]{Bello, Crowther, Ramos, Morán-López, Pizo
-  \harvardand\ Dent}{2024}{bello2024}
-Bello, C., Crowther, T.~W., Ramos, D.~L., Morán-López, T., Pizo, M.~A.
-  \harvardand\ Dent, D.~H.  \harvardyearleft 2024\harvardyearright ,
-  `Frugivores enhance potential carbon recovery in fragmented landscapes', {\em
-  Nature Climate Change} pp.~1--8.
-
-\harvarditem[Brancalion et~al.]{Brancalion, Niamir, Broadbent, Crouzeilles,
-  Barros, Almeyda~Zambrano, Baccini, Aronson, Goetz, Reid, Strassburg, Wilson
-  \harvardand\ Chazdon}{2019}{brancalion2019}
-Brancalion, P. H.~S., Niamir, A., Broadbent, E., Crouzeilles, R., Barros, F.
-  S.~M., Almeyda~Zambrano, A.~M., Baccini, A., Aronson, J., Goetz, S., Reid,
-  J.~L., Strassburg, B. B.~N., Wilson, S. \harvardand\ Chazdon, R.~L.
-  \harvardyearleft 2019\harvardyearright , `Global restoration opportunities in
-  tropical rainforest landscapes', {\em Science Advances} {\bf 5}(7),~eaav3223.
-
-\harvarditem[Brun et~al.]{Brun, Zimmermann, Hari, Pellissier \harvardand\
-  Karger}{2022}{brun2022}
-Brun, P., Zimmermann, N.~E., Hari, C., Pellissier, L. \harvardand\ Karger,
-  D.~N.  \harvardyearleft 2022\harvardyearright , `Global climate-related
-  predictors at kilometer resolution for the past and future', {\em Earth
-  System Science Data} {\bf 14}(12),~5573--5603.
-
-\harvarditem[Chagas et~al.]{Chagas, Martines \harvardand\
-  Toppa}{2024}{chagas2024}
-Chagas, R.~L., Martines, M.~R. \harvardand\ Toppa, R.~H.  \harvardyearleft
-  2024\harvardyearright , `Analyzing the role of public policies in landscape
-  connectivity', {\em Environment, Development and Sustainability} {\bf
-  26}(11).
-
-\harvarditem[Chaves et~al.]{Chaves, Carnaval, Leal, Santos, Monteiro
-  \harvardand\ Palma-Silva}{2025}{chaves2025}
-Chaves, C. J.~N., Carnaval, A.~C., Leal, B. S.~S., Santos, J.~P., Monteiro, E.
-  C.~S. \harvardand\ Palma-Silva, C.  \harvardyearleft 2025\harvardyearright ,
-  `Dispersal {Ability} {Reduces} {Thermal} {Specialization} and {Prevents}
-  {Climate}-{Driven} {Extinctions} in a {Neotropical} {Rainforest}', {\em
-  Global Change Biology} {\bf 31}(8),~e70399.
-
-\harvarditem[Da~Silva et~al.]{Da~Silva, Gonçalves-Souza, Paterno, Provete
-  \harvardand\ Vancine}{2022}{dasilva2022}
-Da~Silva, F.~R., Gonçalves-Souza, T., Paterno, G.~B., Provete, D.~B.
-  \harvardand\ Vancine, M.~H.  \harvardyearleft 2022\harvardyearright , {\em
-  Análises Ecológicas no R}, {NUPEEA}.
-\newline\harvardurl{https://analises-ecologicas.com}
-
-\harvarditem[Daigle et~al.]{Daigle, Metaxas, Balbar, McGowan, Treml, Kuempel,
-  Possingham \harvardand\ Beger}{2020}{daigle2020}
-Daigle, R.~M., Metaxas, A., Balbar, A.~C., McGowan, J., Treml, E.~A., Kuempel,
-  C.~D., Possingham, H.~P. \harvardand\ Beger, M.  \harvardyearleft
-  2020\harvardyearright , `Operationalizing ecological connectivity in spatial
-  conservation planning with {Marxan} {Connect}', {\em Methods in Ecology and
-  Evolution} {\bf 11}(4),~570--579.
-
-\harvarditem[Duarte et~al.]{Duarte, Mitchell, Martello, Gregr, Paglia, Chan
-  \harvardand\ Ribeiro}{2020}{duarte2020}
-Duarte, G.~T., Mitchell, M., Martello, F., Gregr, E.~J., Paglia, A.~P., Chan,
-  K. M.~A. \harvardand\ Ribeiro, M.~C.  \harvardyearleft 2020\harvardyearright
-  , `A user-inspired framework and tool for restoring multifunctional
-  landscapes: putting into practice stakeholder and scientific knowledge of
-  landscape services', {\em Landscape Ecology} {\bf 35}(11),~2535--2548.
-
-\harvarditem[Faria et~al.]{Faria, Mariano-Neto, Cazetta, Baumgarten,
-  Morante-Filho \harvardand\ Rocha-Santos}{2025}{faria2025}
-Faria, D., Mariano-Neto, E., Cazetta, E., Baumgarten, J., Morante-Filho, J.~C.
-  \harvardand\ Rocha-Santos, L.  \harvardyearleft 2025\harvardyearright ,
-  `Multiple drivers shaping tree regeneration in forest remnants within
-  human-modified tropical landscapes', {\em Biological Conservation} {\bf
-  308},~111224.
-
-\harvarditem[Gonçalves-Souza et~al.]{Gonçalves-Souza, Chase, Haddad, Vancine,
-  Didham, Melo, Aizen, Bernard, Chiarello, Faria, Gibb, de~Lima, Magnago,
-  Mariano-Neto, Nogueira, Nemésio, Passamani, Pinho, Rocha-Santos, Rodrigues,
-  Safar, Santos, Soto-Werschitz, Tabarelli, Uehara-Prado, Vasconcelos, Vieira
-  \harvardand\ Sanders}{2025}{goncalvessouza2025}
-Gonçalves-Souza, T., Chase, J.~M., Haddad, N.~M., Vancine, M.~H., Didham,
-  R.~K., Melo, F. L.~P., Aizen, M.~A., Bernard, E., Chiarello, A.~G., Faria,
-  D., Gibb, H., de~Lima, M.~G., Magnago, L. F.~S., Mariano-Neto, E., Nogueira,
-  A.~A., Nemésio, A., Passamani, M., Pinho, B.~X., Rocha-Santos, L.,
-  Rodrigues, R.~C., Safar, N. V.~H., Santos, B.~A., Soto-Werschitz, A.,
-  Tabarelli, M., Uehara-Prado, M., Vasconcelos, H.~L., Vieira, S. \harvardand\
-  Sanders, N.~J.  \harvardyearleft 2025\harvardyearright , `Species turnover
-  does not rescue biodiversity in fragmented landscapes', {\em Nature} {\bf
-  640},~702--706.
-
-\harvarditem[Guisan et~al.]{Guisan, Thuiller \harvardand\
-  Zimmermann}{2017}{guisan2017}
-Guisan, A., Thuiller, W. \harvardand\ Zimmermann, N.~E.  \harvardyearleft
-  2017\harvardyearright , {\em Habitat {Suitability} and {Distribution}
-  {Models}: {With} {Applications} in {R}}, Cambridge University Press.
-
-\harvarditem[Hatfield et~al.]{Hatfield, Orme \harvardand\
-  Banks-Leite}{2018}{hatfield2018}
-Hatfield, J.~H., Orme, C. D.~L. \harvardand\ Banks-Leite, C.  \harvardyearleft
-  2018\harvardyearright , `Using functional connectivity to predict potential
-  meta-population sizes in the {Brazilian} {Atlantic} {Forest}', {\em
-  Perspectives in Ecology and Conservation} {\bf 16}(4).
-
-\harvarditem[Huais et~al.]{Huais, Osorio‐Olvera, Cordier, Tomba, Soberón,
-  Loyola \harvardand\ Nori}{2025}{huais2025}
-Huais, P.~Y., Osorio‐Olvera, L., Cordier, J.~M., Tomba, A.~N., Soberón, J.,
-  Loyola, R. \harvardand\ Nori, J.  \harvardyearleft 2025\harvardyearright ,
-  `Rethinking {Global} {Hotspots} for {Threatened} {Terrestrial}
-  {Vertebrates}', {\em Global Ecology and Biogeography} {\bf 34}(1),~e13942.
-
-\harvarditem[Keeley et~al.]{Keeley, Beier \harvardand\
-  Jenness}{2021}{keeley2021}
-Keeley, A. T.~H., Beier, P. \harvardand\ Jenness, J.~S.  \harvardyearleft
-  2021\harvardyearright , `Connectivity metrics for conservation planning and
-  monitoring', {\em Biological Conservation} {\bf 255},~109008.
-
-\harvarditem[Landau et~al.]{Landau, Shah, Anantharaman \harvardand\
-  Hall}{2021}{landau2021}
-Landau, V., Shah, V., Anantharaman, R. \harvardand\ Hall, K.  \harvardyearleft
-  2021\harvardyearright , `Omniscape.jl: {Software} to compute omnidirectional
-  landscape connectivity', {\em Journal of Open Source Software} {\bf
-  6}(57),~2829.
-
-\harvarditem[Manes et~al.]{Manes, Rocha, Oliveira, Liévano‐Latorre,
-  De~Almeida‐Rocha, Capellão, Cordeiro, Dib, Lacerda, Latawiec, Niemeyer,
-  Resende \harvardand\ Loyola}{2025}{manes2025}
-Manes, S., Rocha, D. S.~B., Oliveira, L., Liévano‐Latorre, L.~F.,
-  De~Almeida‐Rocha, J.~M., Capellão, R., Cordeiro, C.~L., Dib, V., Lacerda,
-  E., Latawiec, A., Niemeyer, J., Resende, F. \harvardand\ Loyola, R.
-  \harvardyearleft 2025\harvardyearright , `Planning for the {Restoration} of
-  {Functional} {Connectivity} in {Brazil}', {\em Journal of Biogeography} {\bf
-  52}(4),~e15090.
-
-\harvarditem[Moilanen et~al.]{Moilanen, Lehtinen, Kohonen, Jalkanen, Virtanen
-  \harvardand\ Kujala}{2022}{moilanen2022}
-Moilanen, A., Lehtinen, P., Kohonen, I., Jalkanen, J., Virtanen, E.~A.
-  \harvardand\ Kujala, H.  \harvardyearleft 2022\harvardyearright , `Novel
-  methods for spatial prioritization with applications in conservation, land
-  use planning and ecological impact avoidance', {\em Methods in Ecology and
-  Evolution} {\bf 13}(5),~1062--1072.
-
-\harvarditem[Muylaert et~al.]{Muylaert, Kingston, Luo, Vancine, Galli, Carlson,
-  John, Rulli \harvardand\ Hayman}{2022}{muylaert2022}
-Muylaert, R.~L., Kingston, T., Luo, J., Vancine, M.~H., Galli, N., Carlson,
-  C.~J., John, R.~S., Rulli, M.~C. \harvardand\ Hayman, D. T.~S.
-  \harvardyearleft 2022\harvardyearright , `Present and future distribution of
-  bat hosts of sarbecoviruses: implications for conservation and public
-  health', {\em Proceedings of the Royal Society B: Biological Sciences} {\bf
-  289}(1975),~20220397.
-
-\harvarditem[Naidoo et~al.]{Naidoo, Aylward, Elliott, Keeley, Kinnaird, Knight,
-  Papp, Thapa \harvardand\ Antelo}{2025}{naidoo2025}
-Naidoo, R., Aylward, C., Elliott, W., Keeley, A., Kinnaird, M., Knight, M.,
-  Papp, C.-R., Thapa, K. \harvardand\ Antelo, R.  \harvardyearleft
-  2025\harvardyearright , `From science to impact: {Conserving} ecological
-  connectivity in large conservation landscapes', {\em Proceedings of the
-  National Academy of Sciences} {\bf 122}(31),~e2410937122.
-
-\harvarditem[Neteler et~al.]{Neteler, Bowman, Landa \harvardand\
-  Metz}{2012}{neteler2012}
-Neteler, M., Bowman, M.~H., Landa, M. \harvardand\ Metz, M.  \harvardyearleft
-  2012\harvardyearright , `{GRASS} {GIS}: {A} multi-purpose open source {GIS}',
-  {\em Environmental Modelling \& Software} {\bf 31},~124--130.
-
-\harvarditem[Newell et~al.]{Newell, Dale \harvardand\ Lister}{2022}{newell2022}
-Newell, R., Dale, A. \harvardand\ Lister, N.-M.  \harvardyearleft
-  2022\harvardyearright , `An integrated climate-biodiversity framework to
-  improve planning and policy: an application to wildlife crossings and
-  landscape connectivity', {\em Ecology and Society} {\bf 27}(1),~art23.
-
-\harvarditem[Oehri et~al.]{Oehri, Wood, Touratier, Leung \harvardand\
-  Gonzalez}{2024}{oehri2024}
-Oehri, J., Wood, S. L.~R., Touratier, E., Leung, B. \harvardand\ Gonzalez, A.
-  \harvardyearleft 2024\harvardyearright , `Rapid evaluation of habitat
-  connectivity change to safeguard multispecies persistence in
-  human-transformed landscapes', {\em Biodiversity and Conservation} {\bf
-  33}(14),~4043--4071.
-
-\harvarditem[Poggio et~al.]{Poggio, de~Sousa, Batjes, Heuvelink, Kempen,
-  Ribeiro \harvardand\ Rossiter}{2021}{poggio2021}
-Poggio, L., de~Sousa, L.~M., Batjes, N.~H., Heuvelink, G. B.~M., Kempen, B.,
-  Ribeiro, E. \harvardand\ Rossiter, D.  \harvardyearleft 2021\harvardyearright
-  , `{SoilGrids} 2.0: producing soil information for the globe with quantified
-  spatial uncertainty', {\em SOIL} {\bf 7}(1),~217--240.
-
-\harvarditem{{R Core Team}}{2025}{r2025}
-{R Core Team}  \harvardyearleft 2025\harvardyearright , {\em R: A Language and
-  Environment for Statistical Computing}, R Foundation for Statistical
-  Computing, Vienna, Austria.
-\newline\harvardurl{https://www.R-project.org/}
-
-\harvarditem[Ribeiro et~al.]{Ribeiro, Velazco, Guidoni-Martins, Tessarolo,
-  Jardim, Bachman \harvardand\ Loyola}{2022}{ribeiro2022}
-Ribeiro, B.~R., Velazco, S. J.~E., Guidoni-Martins, K., Tessarolo, G., Jardim,
-  L., Bachman, S.~P. \harvardand\ Loyola, R.  \harvardyearleft
-  2022\harvardyearright , `bdc: {A} toolkit for standardizing, integrating and
-  cleaning biodiversity data', {\em Methods in Ecology and Evolution} {\bf
-  13}(7),~1421--1428.
-
-\harvarditem{Scarano \harvardand\ Ceotto}{2015}{scarano2015}
-Scarano, F.~R. \harvardand\ Ceotto, P.  \harvardyearleft 2015\harvardyearright
-  , `Brazilian {Atlantic} forest: impact, vulnerability, and adaptation to
-  climate change', {\em Biodiversity and Conservation} {\bf 24}(9),~2319--2331.
-
-\harvarditem[Tambosi et~al.]{Tambosi, Martensen, Ribeiro \harvardand\
-  Metzger}{2014}{tambosi2014}
-Tambosi, L.~R., Martensen, A.~C., Ribeiro, M.~C. \harvardand\ Metzger, J.~P.
-  \harvardyearleft 2014\harvardyearright , `A {Framework} to {Optimize}
-  {Biodiversity} {Restoration} {Efforts} {Based} on {Habitat} {Amount} and
-  {Landscape} {Connectivity}: {Optimizing} {Restoration} {Based} on {Landscape}
-  {Resilience}', {\em Restoration Ecology} {\bf 22}(2),~169--177.
-
-\harvarditem[Tonetti et~al.]{Tonetti, Bocalini, Schunck, Vancine, Butti,
-  Ribeiro \harvardand\ Pizo}{2024}{tonetti2024}
-Tonetti, V., Bocalini, F., Schunck, F., Vancine, M.~H., Butti, M., Ribeiro, M.
-  \harvardand\ Pizo, M.  \harvardyearleft 2024\harvardyearright , `The
-  protected areas network may be insufficient to protect bird diversity in a
-  fragmented tropical hotspot under different climate scenarios', {\em
-  Perspectives in Ecology and Conservation} {\bf 22}(1),~63--71.
-
-\harvarditem[Van~Moorter et~al.]{Van~Moorter, Kivimäki, Panzacchi, Saura,
-  Brandão~Niebuhr, Strand \harvardand\ Saerens}{2023}{vanmoorter2023}
-Van~Moorter, B., Kivimäki, I., Panzacchi, M., Saura, S., Brandão~Niebuhr, B.,
-  Strand, O. \harvardand\ Saerens, M.  \harvardyearleft 2023\harvardyearright ,
-  `Habitat functionality: {Integrating} environmental and geographic space in
-  niche modeling for conservation planning', {\em Ecology} {\bf 104}(7),~e4105.
-
-\harvarditem[Vancine et~al.]{Vancine, Duarte, de~Souza, Giovanelli,
-  Martins-Sobrinho, López, Bovo, Maffei, Lion, Ribeiro~Júnior, Brassaloti,
-  da~Costa, Sawakuchi, Forti, Cacciali, Bertoluci, Haddad \harvardand\
-  Ribeiro}{2018}{vancine2018}
-Vancine, M.~H., Duarte, K. d.~S., de~Souza, Y.~S., Giovanelli, J. G.~R.,
-  Martins-Sobrinho, P.~M., López, A., Bovo, R.~P., Maffei, F., Lion, M.~B.,
-  Ribeiro~Júnior, J.~W., Brassaloti, R., da~Costa, C. O.~R., Sawakuchi, H.~O.,
-  Forti, L.~R., Cacciali, P., Bertoluci, J., Haddad, C. F.~B. \harvardand\
-  Ribeiro, M.~C.  \harvardyearleft 2018\harvardyearright , `{ATLANTIC}
-  {AMPHIBIANS}: a data set of amphibian communities from the atlantic forests
-  of south america', {\em Ecology} {\bf 99}(7),~1692--1692.
-
-\harvarditem[Vancine et~al.]{Vancine, Muylaert, Niebuhr, Oshima, Tonetti,
-  Bernardo, De~Angelo, Rosa, Grohmann \harvardand\ Ribeiro}{2024}{vancine2024}
-Vancine, M.~H., Muylaert, R.~L., Niebuhr, B.~B., Oshima, J. E. D.~F., Tonetti,
-  V., Bernardo, R., De~Angelo, C., Rosa, M.~R., Grohmann, C.~H. \harvardand\
-  Ribeiro, M.~C.  \harvardyearleft 2024\harvardyearright , `The atlantic forest
-  of south america: Spatiotemporal dynamics of the vegetation and implications
-  for conservation', {\em Biological Conservation} {\bf 291},~110499.
-
-\harvarditem[Vancine et~al.]{Vancine, Niebuhr, Muylaert, Oshima, Tonetti,
-  Bernardo, Alves, Zanette, Souza, Giovanelli, Grohmann, Galetti \harvardand\
-  Ribeiro}{2026}{vancine2026a}
-Vancine, M.~H., Niebuhr, B.~B., Muylaert, R.~L., Oshima, J. E. d.~F., Tonetti,
-  V., Bernardo, R., Alves, R. S.~C., Zanette, E.~M., Souza, V.~C., Giovanelli,
-  J. G.~R., Grohmann, C.~H., Galetti, M. \harvardand\ Ribeiro, M.~C.
-  \harvardyearleft 2026\harvardyearright , `{ATLANTIC} {SPATIAL}: a dataset of
-  landscape, topographic, hydrologic and anthropogenic metrics for the atlantic
-  forest', {\em Ecology} {\bf in press.}
-
-\harvarditem[Velazco et~al.]{Velazco, Rose, de~Andrade, Minoli \harvardand\
-  Franklin}{2022}{velazco2022}
-Velazco, S. J.~E., Rose, M.~B., de~Andrade, A. F.~A., Minoli, I. \harvardand\
-  Franklin, J.  \harvardyearleft 2022\harvardyearright , `flexsdm: {An} r
-  package for supporting a comprehensive and flexible species distribution
-  modelling workflow', {\em Methods in Ecology and Evolution} {\bf
-  13}(8),~1661--1669.
-
-\harvarditem[Zhang et~al.]{Zhang, Cheng \harvardand\ Wu}{2023}{zhang2023}
-Zhang, T., Cheng, C. \harvardand\ Wu, X.  \harvardyearleft
-  2023\harvardyearright , `Mapping the spatial heterogeneity of global land use
-  and land cover from 2020 to 2100 at a 1 km resolution', {\em Scientific Data}
-  {\bf 10}(1),~748.
-
-\end{thebibliography}

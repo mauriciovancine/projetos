@@ -30,7 +30,12 @@
 %==============================================================================
 % Referencias
 %==============================================================================
-\usepackage{natbib}
+\usepackage[
+  backend=biber,
+  style=apa,
+  language=brazil
+]{biblatex}
+\addbibresource{refs.bib}
 
 %==============================================================================
 % Hiperlinks
@@ -141,7 +146,7 @@ Este projeto propõe integrar dados ambientais e de saúde para avaliar os impac
 \setcounter{page}{1}
 
 \section{Introdução}
-Este projeto propõe integrar dados ambientais e de saúde para avaliar os impactos de agrotóxicos no Brasil. A abordagem combina informações de uso e cobertura da terra, como as geradas pelo MapBiomas, com dados de qualidade da água e registros de saúde pública do Sistema Único de Saúde \citep{huais2025}. 
+Este projeto propõe integrar dados ambientais e de saúde para avaliar os impactos de agrotóxicos no Brasil. A abordagem combina informações de uso e cobertura da terra, como as geradas pelo MapBiomas, com dados de qualidade da água e registros de saúde pública do Sistema Único de Saúde \parencite{huais2025}. 
 
 %==============================================================================
 % OBJETIVOS
@@ -454,7 +459,6 @@ Material de consumo & 500 & 500 & 500 & 500 & 500 & 500 \\
 %==============================================================================
 % REFERÊNCIAS
 %==============================================================================
-\bibliographystyle{agsm}
-\bibliography{refs}
+\printbibliography
 
 \end{document}
