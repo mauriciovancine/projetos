@@ -1,0 +1,413 @@
+%==============================================================================
+% Projeto de Pesquisa
+%==============================================================================
+
+\documentclass[12pt,a4paper,oneside]{article}
+
+%==============================================================================
+% Pacotes essenciais
+%==============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+% Fonte Times New Roman-like
+\usepackage{newtxtext,newtxmath}
+
+\usepackage{setspace}
+\setstretch{1.0}
+
+\usepackage{indentfirst}
+\usepackage{ragged2e}
+\usepackage{graphicx}
+\usepackage{amsmath}
+
+%==============================================================================
+% Tabelas
+%==============================================================================
+\usepackage{booktabs}
+\usepackage[table]{xcolor} 
+
+%==============================================================================
+% Referencias
+%==============================================================================
+\usepackage[
+  backend=biber,
+  style=apa,
+  language=brazil
+]{biblatex}
+\addbibresource{refs.bib}
+
+%==============================================================================
+% Hiperlinks
+%==============================================================================
+\usepackage[
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+]{hyperref}
+
+%==============================================================================
+% Configuracao da pagina
+%==============================================================================
+\usepackage{geometry}
+\geometry{
+    a4paper,
+    left=2.5cm,
+    right=2.5cm,
+    top=3cm,
+    bottom=2cm
+}
+
+\usepackage{fancyhdr}
+\usepackage{parskip}
+
+%==============================================================================
+% Formatacao dos titulos
+%==============================================================================
+\usepackage{titlesec}
+
+% Seções e subseções em tamanho normal (12pt)
+\titleformat{\section}{\normalsize\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries}{\thesubsubsection}{1em}{}
+
+%==============================================================================
+% Nomes em portugues
+%==============================================================================
+\renewcommand{\contentsname}{Sumário}
+\renewcommand{\refname}{Referências}
+
+%==============================================================================
+% Cabecalho e rodape
+%==============================================================================
+\pagestyle{fancy}
+\lhead{\footnotesize Projeto de Pesquisa}
+\rhead{\footnotesize \emph{Maurício Humberto Vancine}}
+\cfoot{}
+\rfoot{\bfseries\thepage}
+
+%==============================================================================
+% INÍCIO DO DOCUMENTO
+%==============================================================================
+\begin{document}
+
+%==============================================================================
+% CAPA
+%==============================================================================
+\begin{center}
+\thispagestyle{empty}
+
+PROJETO DE PESQUISA \\[0.3cm]
+UNIVERSIDADE ESTADUAL DE CAMPINAS (UNICAMP) 
+
+\vfill
+
+\textbf{Integração de Dados Climáticos e Registros de Desastres para Avaliação de Riscos no Brasil}
+
+\vfill
+
+\begin{minipage}{0.85\textwidth}
+\noindent Projeto de Pesquisa apresentado à Universidade Estadual de Campinas (Unicamp).
+\end{minipage}
+
+\vspace{1cm}
+
+\textbf{Candidato}: Maurício Humberto Vancine
+
+Campinas/SP -- 2026
+
+\end{center}
+
+%==============================================================================
+% RESUMO
+%==============================================================================
+\newpage
+\fancyfoot[R]{}
+\section*{Resumo}
+Eventos extremos associados ao clima têm aumentado em frequência e intensidade, resultando em impactos socioambientais significativos no Brasil. Apesar do avanço na disponibilidade de dados climáticos de alta resolução, como ERA5 e MODIS, a integração destes com bases sistemáticas de desastres ainda é incipiente. Este projeto propõe integrar dados climáticos reanalisados e de sensoriamento remoto com o Atlas Digital de Desastres do Brasil para identificar padrões espaço-temporais e inferir relações causais entre variáveis climáticas e ocorrência de desastres. Utilizando abordagens estatísticas e modelos espaço-temporais, o projeto busca compreender tendências recentes e projetar cenários futuros de risco climático no país.
+
+\vspace{0.5cm}
+\noindent \textbf{Palavras-chave:} extremos climáticos; desastres naturais; variabilidade climática; análise espaço-temporal; sensoriamento remoto; modelagem estatística; mudanças climáticas.
+
+%==============================================================================
+% SUMARIO
+%==============================================================================
+\newpage
+\tableofcontents
+
+%==============================================================================
+% INTRODUÇÃO
+%==============================================================================
+\newpage
+\fancyfoot[R]{\bfseries\thepage}
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\section{Introdução}
+O aumento de eventos climáticos extremos tem sido amplamente documentado, incluindo secas, enchentes e ondas de calor. No Brasil, esses eventos são registrados no Atlas Digital de Desastres, que fornece informações detalhadas sobre localização, tipo e impacto dos desastres. Paralelamente, bases como ERA5 e produtos MODIS oferecem dados contínuos de variáveis climáticas e ambientais.
+
+No entanto, a lacuna entre dados físicos do clima e impactos registrados ainda limita a compreensão integrada dos sistemas socioecológicos. Uma abordagem quantitativa que conecte essas bases pode revelar padrões emergentes e auxiliar na previsão de riscos.
+
+%==============================================================================
+% OBJETIVOS
+%==============================================================================
+\section{Objetivos}
+
+\subsection{Objetivo geral}
+Avaliar a relação entre variáveis climáticas derivadas de ERA5/MODIS e a ocorrência de desastres no Brasil, identificando padrões espaço-temporais e tendências climáticas associadas.
+
+\subsection{Objetivos específicos}
+
+\begin{itemize}
+\item Integrar bases de dados climáticos (ERA5, MODIS) com registros de desastres.
+\item Caracterizar tendências temporais de variáveis climáticas relevantes.
+\item Modelar a probabilidade de ocorrência de desastres em função de variáveis climáticas.
+\item Avaliar diferenças regionais nos determinantes climáticos de desastres.
+\item Projetar cenários futuros de risco sob mudanças climáticas.
+\end{itemize}
+
+%==============================================================================
+% HIPOTESES
+%==============================================================================
+\section{Hipóteses}
+
+\begin{itemize}
+\item H1: A ocorrência de desastres está associada a extremos climáticos (ex.: precipitação intensa, temperatura elevada).
+\item H2: Tendências recentes de aquecimento e alteração no regime de chuvas aumentam a frequência de desastres.
+\item H3: A relação clima-desastre varia regionalmente devido a diferenças socioambientais.
+\end{itemize}
+
+%==============================================================================
+% METODOS
+%==============================================================================
+\section{Métodos}
+
+\subsection{Desastres}
+
+Dados serão obtidos do Atlas Digital de Desastres do Brasil, incluindo:
+\begin{itemize}
+\item Tipo de desastre (enchente, seca, deslizamento, etc.)
+\item Data de ocorrência
+\item Localização (município ou coordenadas)
+\end{itemize}
+
+\subsection{Clima (ERA5)}
+
+\begin{itemize}
+\item Precipitação acumulada
+\item Temperatura do ar
+\item Umidade relativa
+\item Variáveis derivadas (ex.: anomalias, extremos)
+\end{itemize}
+
+\subsection{Sensoriamento remoto (MODIS)}
+
+\begin{itemize}
+\item LST (Land Surface Temperature)
+\item NDVI/EVI
+\item Índices de seca
+\end{itemize}
+
+\subsection{Integração de dados}
+
+Os dados serão agregados em uma grade espacial comum (ex.: 0.1° ou 10 km). Eventos de desastres serão associados a condições climáticas em janelas temporais anteriores (lags).
+
+\subsection{Análise exploratória}
+
+\begin{itemize}
+\item Séries temporais de eventos e variáveis climáticas
+\item Detecção de tendências (ex.: Mann-Kendall)
+\item Análise de extremos (percentis, índices climáticos)
+\end{itemize}
+
+\subsection{Modelagem estatística}
+
+\begin{itemize}
+\item GLMs/GLMMs (Poisson ou binomial)
+\item Modelos espaço-temporais
+\item Modelos de risco (hazard models)
+\end{itemize}
+
+Exemplo de modelo:
+
+\begin{equation}
+Y_{i,t} \sim \text{Poisson}(\lambda_{i,t})
+\end{equation}
+
+\begin{equation}
+\log(\lambda_{i,t}) = \beta_0 + \beta_1 X_{prec} + \beta_2 X_{temp} + \beta_3 X_{anom} + u_i + v_t
+\end{equation}
+
+\subsection{Projeções futuras}
+
+Serão utilizados cenários climáticos (ex.: CMIP6) para projetar mudanças na probabilidade de desastres.
+
+%==============================================================================
+% CRONOGRAMA
+%==============================================================================
+\section{Cronograma}
+
+O cronograma está estruturado em três anos, com execução parcialmente sobreposta dos objetivos, integrando modelagem espacial, validação empírica e análise epidemiológica.
+
+\renewcommand{\arraystretch}{1.5}
+\begin{center}
+\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{5.2cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}|>{\centering\arraybackslash}p{1.3cm}}
+\toprule
+\textbf{Atividades} 
+& \multicolumn{2}{c|}{\textbf{Ano 1}} 
+& \multicolumn{2}{c|}{\textbf{Ano 2}} 
+& \multicolumn{2}{c}{\textbf{Ano 3}} \\
+
+\cmidrule(r){2-3} \cmidrule(r){4-5} \cmidrule(r){6-7}
+& \textbf{1º Sem.} & \textbf{2º Sem.} 
+& \textbf{1º Sem.} & \textbf{2º Sem.} 
+& \textbf{1º Sem.} & \textbf{2º Sem.} \\
+\midrule
+
+% Atividades gerais
+\multicolumn{7}{l}{\textbf{Atividades gerais}} \\
+Proposta para financiamento
+& \cellcolor{gray!50} & & & & & \\
+Formação de alunos
+& \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+Orientação de alunos
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Divulgação científica
+& & \cellcolor{gray!50} & & \cellcolor{gray!50} & & \cellcolor{gray!50}\\
+
+% Objetivo 1
+\multicolumn{7}{l}{\textbf{Objetivo 1: compilação e processamento de dados climáticos e de desastres}} \\
+Aquisição e processamento de dados (ERA5, MODIS, Atlas de Desastres)
+& \cellcolor{gray!50} & \cellcolor{gray!50} & & & & \\
+Construção de base integrada (grid espaço-temporal)
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+Análise exploratória e derivação de métricas climáticas
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+\hline
+
+% Objetivo 2
+\multicolumn{7}{l}{\textbf{Objetivo 2: análise de extremos e tendências climáticas}} \\
+Cálculo de índices de extremos (precipitação, temperatura)
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & & & \\
+Análise de tendências (séries temporais, Mann-Kendall)
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+Caracterização de variabilidade climática regional
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+\hline
+
+% Objetivo 3
+\multicolumn{7}{l}{\textbf{Objetivo 3: modelagem da relação clima–desastres}} \\
+Definição de variáveis e lags climáticos
+& & & \cellcolor{gray!50} & & & \\
+Modelagem estatística (GLM, GLMM)
+& & & \cellcolor{gray!50} & \cellcolor{gray!50} & & \\
+Modelos espaço-temporais
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+\hline
+
+% Objetivo 4
+\multicolumn{7}{l}{\textbf{Objetivo 4: projeções e cenários futuros}} \\
+Integração com cenários climáticos (CMIP6)
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Projeção de risco de desastres
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \\
+Mapeamento de áreas prioritárias de risco
+& & & & & \cellcolor{gray!50} & \\
+\hline
+
+% Objetivo 5
+\multicolumn{7}{l}{\textbf{Objetivo 5: síntese e disseminação científica}} \\
+Redação de manuscritos científicos
+& & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+Submissão e revisão de artigos
+& & & & \cellcolor{gray!50} & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+Disponibilização de dados e reprodutibilidade
+& & & & & \cellcolor{gray!50} & \cellcolor{gray!50}\\
+
+\bottomrule
+\end{tabular}
+\end{center}
+%==============================================================================
+% RESULTADOS ESPERADOS
+%==============================================================================
+\section{Resultados esperados}
+
+\subsection{Produção científica}
+\begin{itemize}
+\item Publicação de artigos científicos sobre a relação entre variáveis climáticas e ocorrência de desastres no Brasil, integrando dados de reanálise climática (ERA5), sensoriamento remoto (MODIS) e registros do Atlas de Desastres.
+\item Publicação de estudos sobre o papel de extremos climáticos (e.g., precipitação intensa, ondas de calor) na ocorrência de desastres, incluindo a derivação e aplicação de índices climáticos.
+\item Publicação de artigos sobre padrões espaço-temporais de desastres, utilizando modelos estatísticos e modelos espaço-temporais.
+\item Publicação de estudos sobre tendências climáticas recentes e sua associação com mudanças na frequência e intensidade de desastres.
+\item Publicação de análises preditivas incorporando cenários climáticos futuros (e.g., CMIP6), avaliando mudanças no risco de desastres sob diferentes trajetórias de aquecimento.
+\item Estabelecimento de colaborações nacionais e internacionais nas áreas de climatologia, ecologia espacial, sensoriamento remoto e ciência de desastres.
+\end{itemize}
+
+\subsection{Impactos acadêmicos}
+\begin{itemize}
+\item Formação de recursos humanos qualificados em análise espaço-temporal, modelagem climática e integração de dados ambientais.
+\item Integração interdisciplinar entre climatologia, ecologia, geografia e ciência de dados.
+\item Consolidação de grupos de pesquisa como referência em estudos de riscos climáticos e desastres.
+\item Organização de cursos, workshops e treinamentos em análise de extremos climáticos, modelagem espaço-temporal e uso de dados de reanálise e sensoriamento remoto.
+\end{itemize}
+
+\subsection{Aplicações práticas}
+\begin{itemize}
+\item Desenvolvimento de mapas de risco climático associados à ocorrência de desastres em diferentes regiões do Brasil.
+\item Apoio à tomada de decisão em políticas públicas voltadas à prevenção e mitigação de desastres naturais.
+\item Identificação de áreas prioritárias para monitoramento e adaptação frente a mudanças climáticas.
+\item Subsídios para sistemas de alerta precoce baseados em variáveis climáticas.
+\item Potencial desenvolvimento de plataformas digitais para visualização, integração e disseminação de dados climáticos e de desastres.
+\end{itemize}
+
+%==============================================================================
+% INFRAESTRUTURA NECESSÁRIA
+%==============================================================================
+\section{Infraestrutura}
+A execução do projeto requer uma sala equipada com pelo menos dois computadores com acesso à internet, destinados ao processamento e análise de dados tabulares, geoespaciais e biomédicos. Recomenda-se que as máquinas possuam unidades de armazenamento SSD de, no mínimo, 2~TB, 64~GB de memória RAM e processadores de desempenho equivalente ou superior ao Intel Core Ultra 5, garantindo eficiência na manipulação de grandes volumes de dados e na execução de modelos computacionalmente intensivos.
+
+No contexto biomédico, a infraestrutura deverá suportar o armazenamento, integração e análise de dados provenientes de fontes heterogêneas (e.g., registros epidemiológicos, dados clínicos agregados, bases públicas de saúde e dados ambientais associados), exigindo compatibilidade com softwares estatísticos (R, Python) e ferramentas de geoprocessamento (QGIS, GRASS GIS). Sempre que aplicável, os dados serão tratados de acordo com protocolos de segurança e confidencialidade, respeitando normas éticas e de proteção de dados.
+
+Para assegurar a integridade, segurança e reprodutibilidade dos dados, serão utilizados dois dispositivos de armazenamento externo (HDs de 4~TB cada) para backup local, além de um serviço de armazenamento em nuvem (e.g., Google Drive, OneDrive ou Dropbox) para backup remoto e versionamento dos arquivos. Essa estrutura permite redundância no armazenamento e minimiza riscos de perda de dados ao longo do projeto.
+
+%==============================================================================
+% PLANO ORÇAMENTÁRIO
+%==============================================================================
+\section{Plano orçamentário}
+O plano orçamentário prevê três bolsas, considerando o curto período do projeto: uma bolsa de apoio técnico à pesquisa, voltada à compilação e organização de dados; uma bolsa de iniciação científica; e uma bolsa de mestrado. Os valores das bolsas estão baseados na Tabela de Valores de Bolsas no País do CNPq\footnote{Tabela de Valores de Bolsas no País do CNPq em 29/03/2026: \url{https://www.gov.br/cnpq/pt-br/acesso-a-informacao/bolsas-e-auxilios/copy_of_modalidades/tabela-de-valores-no-pais}.}.
+
+\renewcommand{\arraystretch}{1.5}
+\begin{center}
+\begin{tabular}{l|*{6}{>{\centering\arraybackslash}p{1.2cm}}}
+\toprule
+\textbf{Atividades} 
+& \multicolumn{2}{c}{\textbf{Ano 1}} 
+& \multicolumn{2}{c}{\textbf{Ano 2}} 
+& \multicolumn{2}{c}{\textbf{Ano 3}} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+& Sem1 & Sem2 & Sem1 & Sem2 & Sem1 & Sem2 \\
+\midrule
+Bolsa de apoio técnico à pesquisa & 0 & 4.620 & 4.620 & 4.620 & 4.620 & 0\\
+\midrule
+Bolsa de iniciação científica & 0 & 4.200 & 4.200 & 4.200 & 4.200 & 0\\
+\midrule
+Bolsa de mestrado & 0 & 12.600 & 12.600 & 12.600 & 12.600 & 0\\
+\hline
+Computadores & 20.000 & 0 & 0 & 0 & 0 & 0 \\
+\hline
+HDs externos & 2.000 & 0 & 0 & 0 & 0 & 0 \\
+\hline
+Material de consumo & 500 & 500 & 500 & 500 & 500 & 500 \\
+\midrule
+\textbf{Total (R\$)} & \multicolumn{6}{c}{\textbf{R\$ 110.680}} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+%==============================================================================
+% REFERÊNCIAS
+%==============================================================================
+\printbibliography
+
+\end{document}
